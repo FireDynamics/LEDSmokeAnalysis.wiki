@@ -1,0 +1,1 @@
+Explain the structure of the config file and all used variables.
